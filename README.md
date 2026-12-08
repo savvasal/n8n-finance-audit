@@ -2,7 +2,7 @@
 
 Empirical audit of **65** high-view, free (`price = 0`) AI and OCR finance templates published on `n8n.io/workflows` between `2025-01-01` and `2026-07-13` (audited `2026-12-08`).
 
-**Full write-up:** [Happy-Path Finance: Auditing 65 AI Workflows in n8n](https://savvas.alexandrou.eu/2026/12/08/auditing-65-ai-finance-workflows-in-n8n/)
+**Full write-up:** [Happy-Path Finance: Auditing 65 AI Workflows in n8n](https://savvas.alexandrou.eu/2026/12/08/auditing-65-ai-finance-workflows-in-n8n/?utm_source=github&utm_medium=readme&utm_campaign=n8n-finance-audit)
 
 ## Scope & Selection Criteria
 - **Source:** `api.n8n.io/api/templates/search` across `Invoice Processing` and finance/accounting/expense/receipt/ERP keyword queries.
@@ -35,8 +35,23 @@ Empirical audit of **65** high-view, free (`price = 0`) AI and OCR finance templ
 | **Pre-action human review (`4` approval signals + `2` Gmail drafts)** | `6 / 65` | `9.2%` (`90.8%` have none) |
 | — Explicit `sendAndWait` approval gate | `2 / 65` | `3.1%` |
 
-## Re-running
+## Follow-Up Findings (`2026-12-08`)
+
+Following discussion on `r/n8n`, `audit_templates.py` was extended with additive columns (leaving the `n = 65` baseline counts above unchanged):
+
+- **Error-mode split inside the `12/65` (`18.5%`) group:**
+  - `onError: continueErrorOutput`: `6 / 65` (`9.2%`)
+  - `onError: continueRegularOutput` only: `4 / 65` (`6.2%`)
+  - Legacy `continueOnFail: true`: `2 / 65` (`3.1%`)
+- **Retries near writes without dedup:** `3 / 11` workflows with `retryOnFail` also append to Google Sheets without a dedup or `appendOrUpdate` check (`11290`, `5451`, `13215`).
+
+## Re-running and Checking Deltas
 ```bash
-python3 research/n8n-finance-audit/fetch_templates.py
-python3 research/n8n-finance-audit/audit_templates.py
+# Re-run static audit over cached raw/*.json
+python3 audit_templates.py
+
+# Re-download the 65 manifest workflows and inspect upstream template changes
+python3 fetch_templates.py --refresh
+python3 audit_templates.py
+git diff results.csv raw/
 ```

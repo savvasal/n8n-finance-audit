@@ -83,6 +83,8 @@ def audit_workflow(item: dict) -> dict | None:
     has_error_trigger = any(n.get("type") == "n8n-nodes-base.errorTrigger" for n in nodes)
 
     node_on_error = []
+    node_continue_error_output = []
+    node_continue_regular_output = []
     node_continue_on_fail = []
     node_retry = []
     ai_nodes = []
@@ -98,6 +100,10 @@ def audit_workflow(item: dict) -> dict | None:
 
         if n.get("onError") in ("continueErrorOutput", "continueRegularOutput"):
             node_on_error.append(nname)
+        if n.get("onError") == "continueErrorOutput":
+            node_continue_error_output.append(nname)
+        elif n.get("onError") == "continueRegularOutput":
+            node_continue_regular_output.append(nname)
         if n.get("continueOnFail") is True:
             node_continue_on_fail.append(nname)
         if n.get("retryOnFail") is True:
@@ -168,6 +174,8 @@ def audit_workflow(item: dict) -> dict | None:
         "has_error_workflow": has_error_workflow,
         "has_error_trigger": has_error_trigger,
         "has_node_on_error": bool(node_on_error),
+        "has_continue_error_output": bool(node_continue_error_output),
+        "has_continue_regular_output": bool(node_continue_regular_output),
         "has_continue_on_fail": bool(node_continue_on_fail),
         "has_retry_on_fail": bool(node_retry),
         "any_error_handling": any_error_handling,
@@ -208,7 +216,15 @@ def main() -> None:
     err_wf = sum(1 for r in rows if r["has_error_workflow"])
     err_trig = sum(1 for r in rows if r["has_error_trigger"])
     err_node = sum(1 for r in rows if r["has_node_on_error"] or r["has_continue_on_fail"])
+    err_branch_only = sum(1 for r in rows if r["has_continue_error_output"])
+    err_regular_only = sum(
+        1 for r in rows if r["has_continue_regular_output"] and not r["has_continue_error_output"]
+    )
+    err_legacy_continue = sum(1 for r in rows if r["has_continue_on_fail"])
     retry_cnt = sum(1 for r in rows if r["has_retry_on_fail"])
+    retry_ledger_no_dedup = sum(
+        1 for r in rows if r["has_retry_on_fail"] and r["ledger_writes"] and not r["dedup_or_append_or_update"]
+    )
     err_docs_cnt = sum(1 for r in rows if r["mentions_error_in_docs"])
     val_cnt = sum(1 for r in rows if r["has_validation_node"])
     approval_cnt = sum(1 for r in rows if r["has_approval_signal"])
@@ -226,7 +242,11 @@ def main() -> None:
     print(f"    - settings.errorWorkflow: {err_wf}/{total} ({err_wf/total:.1%})")
     print(f"    - Error Trigger node:     {err_trig}/{total} ({err_trig/total:.1%})")
     print(f"    - Node onError/continue:  {err_node}/{total} ({err_node/total:.1%})")
+    print(f"      * continueErrorOutput:  {err_branch_only}/{total} ({err_branch_only/total:.1%})")
+    print(f"      * continueRegular only: {err_regular_only}/{total} ({err_regular_only/total:.1%})")
+    print(f"      * continueOnFail:       {err_legacy_continue}/{total} ({err_legacy_continue/total:.1%})")
     print(f"  Retry on fail configured:   {retry_cnt}/{total} ({retry_cnt/total:.1%})")
+    print(f"    - Retry + write, no dedup:{retry_ledger_no_dedup}/{total} ({retry_ledger_no_dedup}/{retry_cnt} of retried)")
     print(f"  Mentions error in docs:     {err_docs_cnt}/{total} ({err_docs_cnt/total:.1%})")
     print(f"  Domain validation node:     {val_cnt}/{total} ({val_cnt/total:.1%})")
     print(f"  Structured output parser:   {parser_cnt}/{total} ({parser_cnt/total:.1%})")
