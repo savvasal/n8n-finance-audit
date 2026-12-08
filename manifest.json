@@ -1,0 +1,522 @@
+[
+  {
+    "id": 4247,
+    "name": "Invoice processor & validator with OCR, AI & Google Sheets",
+    "totalViews_search": 34793,
+    "createdAt": "2025-05-20T19:58:32.680Z",
+    "author": "itechdp",
+    "url": "https://n8n.io/workflows/4247/"
+  },
+  {
+    "id": 6480,
+    "name": "PDF invoice data extraction & tracking with Google Drive, Claude AI & Telegram",
+    "totalViews_search": 22923,
+    "createdAt": "2025-07-26T08:17:55.222Z",
+    "author": "marconi",
+    "url": "https://n8n.io/workflows/6480/"
+  },
+  {
+    "id": 4376,
+    "name": "Extract invoice data from email to Google Sheets using GPT-4o AI automation",
+    "totalViews_search": 22649,
+    "createdAt": "2025-05-25T06:03:38.031Z",
+    "author": "yaron-nofluff",
+    "url": "https://n8n.io/workflows/4376/"
+  },
+  {
+    "id": 3396,
+    "name": "Parse incoming invoices from Outlook using AI Document Understanding",
+    "totalViews_search": 22041,
+    "createdAt": "2025-04-01T09:17:11.659Z",
+    "author": "jimleuk",
+    "url": "https://n8n.io/workflows/3396/"
+  },
+  {
+    "id": 7990,
+    "name": "Receipt scanning & analysis workflow",
+    "totalViews_search": 20065,
+    "createdAt": "2025-08-28T10:47:11.676Z",
+    "author": "aemal",
+    "url": "https://n8n.io/workflows/7990/"
+  },
+  {
+    "id": 2819,
+    "name": "Simple expense tracker with n8n chat, AI agent and Google Sheets",
+    "totalViews_search": 17160,
+    "createdAt": "2025-01-29T13:43:53.212Z",
+    "author": "scrapeninja",
+    "url": "https://n8n.io/workflows/2819/"
+  },
+  {
+    "id": 4452,
+    "name": "Automated PDF invoice processing & approval flow using OpenAI and Google Sheets",
+    "totalViews_search": 14357,
+    "createdAt": "2025-05-28T08:38:25.269Z",
+    "author": "billy",
+    "url": "https://n8n.io/workflows/4452/"
+  },
+  {
+    "id": 4849,
+    "name": "Automated Invoice Processing with Telegram, GPT-4o, OCR and SAP Integration",
+    "totalViews_search": 12872,
+    "createdAt": "2025-06-10T10:01:39.029Z",
+    "author": "raquelgiugliano",
+    "url": "https://n8n.io/workflows/4849/"
+  },
+  {
+    "id": 3719,
+    "name": "Extract & classify invoices & receipts with Gmail, OpenAI and Google Drive",
+    "totalViews_search": 11845,
+    "createdAt": "2025-04-26T15:03:19.387Z",
+    "author": "devpeer-tom",
+    "url": "https://n8n.io/workflows/3719/"
+  },
+  {
+    "id": 4612,
+    "name": "Personal budget & expense tracker with Google Sheets and alerts MCP",
+    "totalViews_search": 8564,
+    "createdAt": "2025-06-03T08:01:11.360Z",
+    "author": "eantz",
+    "url": "https://n8n.io/workflows/4612/"
+  },
+  {
+    "id": 3960,
+    "name": "Automated financial tracker: Telegram invoices to Notion with Gemini AI reports",
+    "totalViews_search": 7741,
+    "createdAt": "2025-05-09T11:57:48.753Z",
+    "author": "rizqiramadhani",
+    "url": "https://n8n.io/workflows/3960/"
+  },
+  {
+    "id": 5391,
+    "name": "Smart invoice collection system with GPT-4.1, Gmail & Google Sheets",
+    "totalViews_search": 6059,
+    "createdAt": "2025-06-26T20:33:49.422Z",
+    "author": "nicksaraev",
+    "url": "https://n8n.io/workflows/5391/"
+  },
+  {
+    "id": 4451,
+    "name": "AI-powered PDF invoice parser with Google Drive, Google Sheets & OpenAI",
+    "totalViews_search": 6005,
+    "createdAt": "2025-05-28T08:35:56.008Z",
+    "author": "billy",
+    "url": "https://n8n.io/workflows/4451/"
+  },
+  {
+    "id": 11290,
+    "name": "Financial document extraction from Gmail to Google Sheets",
+    "totalViews_search": 5029,
+    "createdAt": "2025-11-27T12:41:35.176Z",
+    "author": "tarasidis",
+    "url": "https://n8n.io/workflows/11290/"
+  },
+  {
+    "id": 4020,
+    "name": "Extract & categorize receipt data with Google OCR, OpenRouter AI & Telegram",
+    "totalViews_search": 3568,
+    "createdAt": "2025-05-13T14:12:43.145Z",
+    "author": "khmuhtadin",
+    "url": "https://n8n.io/workflows/4020/"
+  },
+  {
+    "id": 3951,
+    "name": "Extract and organize Colombian invoices with Gmail, GPT-4o & Google Workspace",
+    "totalViews_search": 3441,
+    "createdAt": "2025-05-09T00:09:17.630Z",
+    "author": "juansave",
+    "url": "https://n8n.io/workflows/3951/"
+  },
+  {
+    "id": 4059,
+    "name": "Extract and save invoice data from Google Drive to Sheets with Dumpling AI",
+    "totalViews_search": 2807,
+    "createdAt": "2025-05-14T21:31:31.196Z",
+    "author": "yang",
+    "url": "https://n8n.io/workflows/4059/"
+  },
+  {
+    "id": 5130,
+    "name": "AI-powered accounting reports from Sabre EDI with GPT-4 and Pinecone RAG",
+    "totalViews_search": 2656,
+    "createdAt": "2025-06-22T16:45:54.084Z",
+    "author": "mohan",
+    "url": "https://n8n.io/workflows/5130/"
+  },
+  {
+    "id": 4361,
+    "name": " Extract Details from Receipts via Telegram with Tesseract and Llama",
+    "totalViews_search": 2635,
+    "createdAt": "2025-05-24T14:19:39.715Z",
+    "author": "khmuhtadin",
+    "url": "https://n8n.io/workflows/4361/"
+  },
+  {
+    "id": 7528,
+    "name": "Personal finance assistant: Query Notion data via Telegram & WhatsApp with Claude AI",
+    "totalViews_search": 2039,
+    "createdAt": "2025-08-17T21:08:32.733Z",
+    "author": "anoop",
+    "url": "https://n8n.io/workflows/7528/"
+  },
+  {
+    "id": 3545,
+    "name": "Automate Purchase Order Form Submissions from Outlook Excel Attachments with AI",
+    "totalViews_search": 1989,
+    "createdAt": "2025-04-14T10:29:07.345Z",
+    "author": "jimleuk",
+    "url": "https://n8n.io/workflows/3545/"
+  },
+  {
+    "id": 11911,
+    "name": "Automate invoice processing with GPT-4o classification and XML export to accounting",
+    "totalViews_search": 1840,
+    "createdAt": "2025-12-18T04:34:27.056Z",
+    "author": "tomo-0310",
+    "url": "https://n8n.io/workflows/11911/"
+  },
+  {
+    "id": 8279,
+    "name": "Extract & store receipt data with GPT-4, OCR, Google Sheets & Notion via Telegram Bot",
+    "totalViews_search": 1826,
+    "createdAt": "2025-09-05T06:13:34.971Z",
+    "author": "tegarkaruniailham",
+    "url": "https://n8n.io/workflows/8279/"
+  },
+  {
+    "id": 8063,
+    "name": "Manage personal data with multiple GPT-4o AI agents: Gmail, Tasks & Finance on Telegram",
+    "totalViews_search": 1453,
+    "createdAt": "2025-08-30T13:47:42.366Z",
+    "author": "mahmoud-shrouf",
+    "url": "https://n8n.io/workflows/8063/"
+  },
+  {
+    "id": 9054,
+    "name": "Automated financial document processing with Google Gemini OCR",
+    "totalViews_search": 1431,
+    "createdAt": "2025-09-28T18:00:36.795Z",
+    "author": "didac-fg",
+    "url": "https://n8n.io/workflows/9054/"
+  },
+  {
+    "id": 6906,
+    "name": "Automate Financial Operations with O3 CFO & GPT-4.1-mini Finance Team",
+    "totalViews_search": 1399,
+    "createdAt": "2025-08-02T18:00:37.200Z",
+    "author": "yaron-nofluff",
+    "url": "https://n8n.io/workflows/6906/"
+  },
+  {
+    "id": 4577,
+    "name": "Automated revenue predictions from Stripe data with GPT-4 and Google Sheets",
+    "totalViews_search": 1266,
+    "createdAt": "2025-06-02T08:35:26.321Z",
+    "author": "yaron-nofluff",
+    "url": "https://n8n.io/workflows/4577/"
+  },
+  {
+    "id": 5739,
+    "name": "Automated invoice data extraction with LlamaParse, Gemini 2.5 & Google Sheets",
+    "totalViews_search": 1244,
+    "createdAt": "2025-07-07T07:03:16.407Z",
+    "author": "arpanjain29",
+    "url": "https://n8n.io/workflows/5739/"
+  },
+  {
+    "id": 6033,
+    "name": "Voice-controlled expense tracker with Siri, AI and Google Sheets",
+    "totalViews_search": 1138,
+    "createdAt": "2025-07-15T17:22:46.285Z",
+    "author": "ailingumi",
+    "url": "https://n8n.io/workflows/6033/"
+  },
+  {
+    "id": 8035,
+    "name": "Multi-modal expense tracking with GPT-4, Gemini OCR, and voice via Telegram",
+    "totalViews_search": 1121,
+    "createdAt": "2025-08-29T16:52:36.594Z",
+    "author": "oussama",
+    "url": "https://n8n.io/workflows/8035/"
+  },
+  {
+    "id": 10923,
+    "name": "Automatic email invoice archiving & data extraction with Gmail, Drive & AI",
+    "totalViews_search": 946,
+    "createdAt": "2025-11-17T12:43:25.268Z",
+    "author": "paoloronco",
+    "url": "https://n8n.io/workflows/10923/"
+  },
+  {
+    "id": 6504,
+    "name": "Automatically create invoices from Gmail labels with GPT-4O + QuickBooks",
+    "totalViews_search": 937,
+    "createdAt": "2025-07-27T00:06:27.108Z",
+    "author": "roshragel",
+    "url": "https://n8n.io/workflows/6504/"
+  },
+  {
+    "id": 4950,
+    "name": "AI-powered receipt and expense tracker with Telegram, Google Sheets & OpenAI",
+    "totalViews_search": 920,
+    "createdAt": "2025-06-16T02:14:52.268Z",
+    "author": "khmuhtadin",
+    "url": "https://n8n.io/workflows/4950/"
+  },
+  {
+    "id": 6062,
+    "name": "Automate invoice processing from Gmail with Azure GPT-4.1 and human verification",
+    "totalViews_search": 872,
+    "createdAt": "2025-07-16T15:09:47.701Z",
+    "author": "sachin",
+    "url": "https://n8n.io/workflows/6062/"
+  },
+  {
+    "id": 9798,
+    "name": "Automated invoice creation & customer communication with Jotform, Xero, Outlook & Telegram",
+    "totalViews_search": 741,
+    "createdAt": "2025-10-16T19:55:53.076Z",
+    "author": "appunitsai",
+    "url": "https://n8n.io/workflows/9798/"
+  },
+  {
+    "id": 5051,
+    "name": "Extract and Organize Receipt Data for Expense Tracking with VLM Run and Google",
+    "totalViews_search": 721,
+    "createdAt": "2025-06-19T16:18:56.806Z",
+    "author": "shahrear",
+    "url": "https://n8n.io/workflows/5051/"
+  },
+  {
+    "id": 10288,
+    "name": "Automate invoice analysis via Telegram with ChatGPT-4o-mini extraction",
+    "totalViews_search": 708,
+    "createdAt": "2025-10-29T16:13:02.647Z",
+    "author": "cschin",
+    "url": "https://n8n.io/workflows/10288/"
+  },
+  {
+    "id": 17039,
+    "name": "Classify documents and extract invoice data with LDXhub AnalyzeDoc and Google Sheets",
+    "totalViews_search": 696,
+    "createdAt": "2026-07-13T10:39:29.484Z",
+    "author": "hidekimori",
+    "url": "https://n8n.io/workflows/17039/"
+  },
+  {
+    "id": 12344,
+    "name": "Post bank statement transactions to QuickBooks Online using OpenRouter AI",
+    "totalViews_search": 573,
+    "createdAt": "2026-01-01T04:26:27.614Z",
+    "author": "infyom",
+    "url": "https://n8n.io/workflows/12344/"
+  },
+  {
+    "id": 5451,
+    "name": "AI Auto-Save Gmail Receipts to Google Sheets + Google Drive",
+    "totalViews_search": 469,
+    "createdAt": "2025-06-29T12:07:36.666Z",
+    "author": "mattxchong",
+    "url": "https://n8n.io/workflows/5451/"
+  },
+  {
+    "id": 4576,
+    "name": "Automated expense approval system with GPT-4, Airtable & Pinecone Vector DB",
+    "totalViews_search": 456,
+    "createdAt": "2025-06-02T08:31:30.713Z",
+    "author": "yaron-nofluff",
+    "url": "https://n8n.io/workflows/4576/"
+  },
+  {
+    "id": 8139,
+    "name": "Automate invoice processing with OCR.Space, GPT-4 & Google Drive to Gmail",
+    "totalViews_search": 424,
+    "createdAt": "2025-09-02T01:39:55.989Z",
+    "author": "michaeltaleb",
+    "url": "https://n8n.io/workflows/8139/"
+  },
+  {
+    "id": 6970,
+    "name": "Track Expenses from Telegram to Google Sheets with GPT-4.1 Mini",
+    "totalViews_search": 386,
+    "createdAt": "2025-08-04T14:53:50.938Z",
+    "author": "trungtran",
+    "url": "https://n8n.io/workflows/6970/"
+  },
+  {
+    "id": 10901,
+    "name": "Automate travel expense extraction with OCR, Mistral AI and Supabase",
+    "totalViews_search": 385,
+    "createdAt": "2025-11-17T05:13:10.956Z",
+    "author": "dbt",
+    "url": "https://n8n.io/workflows/10901/"
+  },
+  {
+    "id": 9760,
+    "name": "Automated invoice generation & payment reminders with QuickBooks, Jotform & GPT-4o",
+    "totalViews_search": 348,
+    "createdAt": "2025-10-16T07:02:44.796Z",
+    "author": "appunitsai",
+    "url": "https://n8n.io/workflows/9760/"
+  },
+  {
+    "id": 13654,
+    "name": "Scan WhatsApp receipt photos and track expenses using Wati and GPT-4o",
+    "totalViews_search": 319,
+    "createdAt": "2026-02-24T12:28:11.825Z",
+    "author": "jiteshdugar",
+    "url": "https://n8n.io/workflows/13654/"
+  },
+  {
+    "id": 9800,
+    "name": "Generate invoices and send AI-powered reminders with Jotform and Xero",
+    "totalViews_search": 311,
+    "createdAt": "2025-10-16T20:41:26.401Z",
+    "author": "appunitsai",
+    "url": "https://n8n.io/workflows/9800/"
+  },
+  {
+    "id": 13557,
+    "name": "Track expenses and income in Google Sheets from Telegram with Google Gemini",
+    "totalViews_search": 309,
+    "createdAt": "2026-02-20T19:21:23.736Z",
+    "author": "andi-sakti",
+    "url": "https://n8n.io/workflows/13557/"
+  },
+  {
+    "id": 6686,
+    "name": "Track Expenses from Receipt Photos with Telegram & Google Sheets using OCR.space",
+    "totalViews_search": 307,
+    "createdAt": "2025-07-30T09:02:35.042Z",
+    "author": "candrareza",
+    "url": "https://n8n.io/workflows/6686/"
+  },
+  {
+    "id": 9763,
+    "name": "Automate invoice creation & smart reminders with Jotform, QuickBooks & Outlook AI",
+    "totalViews_search": 282,
+    "createdAt": "2025-10-16T07:19:18.349Z",
+    "author": "appunitsai",
+    "url": "https://n8n.io/workflows/9763/"
+  },
+  {
+    "id": 13469,
+    "name": "Extract invoice data from Gmail to Airtable with Mistral OCR and GPT-4.1-mini",
+    "totalViews_search": 268,
+    "createdAt": "2026-02-17T18:07:00.066Z",
+    "author": "safa-khan",
+    "url": "https://n8n.io/workflows/13469/"
+  },
+  {
+    "id": 9963,
+    "name": "Extract structured invoice data from JotForm PDFs with GPT-4.1-mini & Sheets",
+    "totalViews_search": 258,
+    "createdAt": "2025-10-21T01:05:01.623Z",
+    "author": "ranjancse",
+    "url": "https://n8n.io/workflows/9963/"
+  },
+  {
+    "id": 9797,
+    "name": "Generate professional invoices with Jotform, Xero, and GPT-powered emails",
+    "totalViews_search": 231,
+    "createdAt": "2025-10-16T19:48:21.142Z",
+    "author": "appunitsai",
+    "url": "https://n8n.io/workflows/9797/"
+  },
+  {
+    "id": 12530,
+    "name": "Send AI sales proposals and Stripe payment links after Calendly calls",
+    "totalViews_search": 224,
+    "createdAt": "2026-01-07T02:16:31.444Z",
+    "author": "clissz",
+    "url": "https://n8n.io/workflows/12530/"
+  },
+  {
+    "id": 8396,
+    "name": "AI-powered invoice extractor via Telegram to Airtable",
+    "totalViews_search": 205,
+    "createdAt": "2025-09-09T00:04:41.402Z",
+    "author": "davids",
+    "url": "https://n8n.io/workflows/8396/"
+  },
+  {
+    "id": 8099,
+    "name": "Extract Colombian invoice data from Drive to Sheets with GPT-4o",
+    "totalViews_search": 197,
+    "createdAt": "2025-08-31T21:52:57.175Z",
+    "author": "caiogarvil",
+    "url": "https://n8n.io/workflows/8099/"
+  },
+  {
+    "id": 9796,
+    "name": "Automate invoice generation & email delivery with Jotform, Xero & GPT-4o-mini",
+    "totalViews_search": 183,
+    "createdAt": "2025-10-16T19:24:45.702Z",
+    "author": "appunitsai",
+    "url": "https://n8n.io/workflows/9796/"
+  },
+  {
+    "id": 13215,
+    "name": "Extract, validate, and log email invoices from Gmail to Google Sheets with GPT-4",
+    "totalViews_search": 146,
+    "createdAt": "2026-02-04T13:58:08.917Z",
+    "author": "pratyush",
+    "url": "https://n8n.io/workflows/13215/"
+  },
+  {
+    "id": 13092,
+    "name": "Convert emailed timesheets into QuickBooks invoices with OCR, AI, Gmail and Sheets",
+    "totalViews_search": 128,
+    "createdAt": "2026-01-29T10:20:51.795Z",
+    "author": "dbt",
+    "url": "https://n8n.io/workflows/13092/"
+  },
+  {
+    "id": 18603,
+    "name": "Extract and validate Gmail invoice PDFs into Google Sheets with OpenAI",
+    "totalViews_search": 121,
+    "createdAt": "2026-08-23T13:22:05.209Z",
+    "author": "fractional-hq",
+    "url": "https://n8n.io/workflows/18603/"
+  },
+  {
+    "id": 11327,
+    "name": "Automate timesheet to invoice conversion with OpenAI, Gmail & Google Workspace",
+    "totalViews_search": 110,
+    "createdAt": "2025-11-28T09:52:51.448Z",
+    "author": "dbt",
+    "url": "https://n8n.io/workflows/11327/"
+  },
+  {
+    "id": 6896,
+    "name": "Automated Trip Expense Claim Form With OpenAI Agent & Google Drive",
+    "totalViews_search": 96,
+    "createdAt": "2025-08-02T15:21:04.891Z",
+    "author": "trungtran",
+    "url": "https://n8n.io/workflows/6896/"
+  },
+  {
+    "id": 16966,
+    "name": "Extract invoice data into Google Sheets with LDX hub AnalyzeDoc Gemini",
+    "totalViews_search": 84,
+    "createdAt": "2026-07-10T11:52:15.463Z",
+    "author": "hidekimori",
+    "url": "https://n8n.io/workflows/16966/"
+  },
+  {
+    "id": 9417,
+    "name": "Automated receipt processing for cashback with Jotform, Gemini 2.5 & Notion",
+    "totalViews_search": 67,
+    "createdAt": "2025-10-09T13:15:40.899Z",
+    "author": "abdullah01",
+    "url": "https://n8n.io/workflows/9417/"
+  },
+  {
+    "id": 7842,
+    "name": "QuickBooks Online MCP Server - Add QuickBooks tool to any AI (Like Claude)",
+    "totalViews_search": 63,
+    "createdAt": "2025-08-25T13:46:14.362Z",
+    "author": "vasarmilan",
+    "url": "https://n8n.io/workflows/7842/"
+  }
+]

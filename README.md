@@ -1,0 +1,42 @@
+# n8n AI/OCR Finance Workflow Audit (`2025–2026`)
+
+Empirical audit of **65** high-view, free (`price = 0`) AI and OCR finance templates published on `n8n.io/workflows` between `2025-01-01` and `2026-07-13` (audited `2026-12-08`).
+
+**Full write-up:** [Happy-Path Finance: Auditing 65 AI Workflows in n8n](https://savvas.alexandrou.eu/2026/12/08/auditing-65-ai-finance-workflows-in-n8n/)
+
+## Scope & Selection Criteria
+- **Source:** `api.n8n.io/api/templates/search` across `Invoice Processing` and finance/accounting/expense/receipt/ERP keyword queries.
+- **Exclusions:**
+  - Templates created before `2025-01-01` (to reflect modern n8n features: `sendAndWait`, `onError`, and structured output parsers).
+  - Crypto, stock trading, and market-ticker workflows.
+  - General personal productivity assistants (e.g., `8500`).
+  - Purely deterministic sync/ETL workflows (kept strictly to workflows using AI/LLM or OCR nodes).
+- **Sample:** Top `65` AI/OCR finance workflows from the top 100 finance templates (`>= 63` search views, up to `34,884` views).
+
+## Files
+- [manifest.json](manifest.json) — Selected template IDs, titles, search views, creation dates, authors, and URLs.
+- [fetch_templates.py](fetch_templates.py) — Downloads raw template payloads from `api.n8n.io/api/templates/workflows/{id}` into `raw/`.
+- [audit_templates.py](audit_templates.py) — Deterministic static analyzer over `raw/*.json`; writes [results.csv](results.csv).
+- [results.csv](results.csv) — Per-workflow audit metrics (`65` rows).
+
+## Key Findings (`n = 65`)
+
+| Signal | Count | Share |
+| :--- | :--- | :--- |
+| **Node-level error handling (`onError` / `continueOnFail`)** | `12 / 65` | `18.5%` (`81.5%` have none) |
+| **`settings.errorWorkflow` / `Error Trigger`** | `0 / 65` | `0.0%` *(expected: workspace-specific ID)* |
+| **Retry on fail (`retryOnFail`)** | `11 / 65` | `16.9%` |
+| **Mentions error handling in setup docs** | `9 / 65` | `13.8%` |
+| **Structured output parser / JSON schema** | `23 / 65` | `35.4%` |
+| **Dedup / `appendOrUpdate` / unique-key check** | `34 / 65` | `52.3%` |
+| **Amount or confidence threshold check** | `15 / 65` | `23.1%` |
+| **Domain/error validation node** | `13 / 65` | `20.0%` |
+| **Post-hoc Slack / Telegram notifications** | `17 / 65` | `26.2%` |
+| **Pre-action human review (`4` approval signals + `2` Gmail drafts)** | `6 / 65` | `9.2%` (`90.8%` have none) |
+| — Explicit `sendAndWait` approval gate | `2 / 65` | `3.1%` |
+
+## Re-running
+```bash
+python3 research/n8n-finance-audit/fetch_templates.py
+python3 research/n8n-finance-audit/audit_templates.py
+```
