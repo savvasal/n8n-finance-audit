@@ -37,7 +37,7 @@ Empirical audit of **65** high-view, free (`price = 0`) AI and OCR finance templ
 
 ## Follow-Up Findings (`2026-12-08`)
 
-Following discussion on `r/n8n`, `audit_templates.py` was extended with additive columns (leaving the `n = 65` baseline counts above unchanged):
+Following [the discussion on r/n8n](https://www.reddit.com/r/n8n/comments/1yfrpjy/comment/19tt29et7337n/), `audit_templates.py` was extended with additive columns (leaving the `n = 65` baseline counts above unchanged):
 
 - **Error-mode split inside the `12/65` (`18.5%`) group:**
   - `onError: continueErrorOutput`: `6 / 65` (`9.2%`)
